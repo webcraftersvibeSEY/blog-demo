@@ -20,6 +20,9 @@
 # production
 /build
 
+# tina
+/public/admin
+
 # misc
 .DS_Store
 *.pem
